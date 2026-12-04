@@ -1,0 +1,10 @@
+# Pinegrow backups and metadata
+_pgbackup/
+_pginfo/
+
+# Local backup files
+*.bak
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

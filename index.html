@@ -1,35 +1,161 @@
-<!doctype html>
-<html lang="pt-Br">
+<!DOCTYPE html>
+<html lang="pt-BR">
 
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
-  <meta name="description" content="Engenharia de Software e Aplicações Web Sob Medida. Vue 3, Quasar Framework, TypeScript e Soluções Desktop Linux."/>
-  <meta property="og:title" content="Lucas Teles Ericeira — Engenheiro de Software"/>
-  <meta property="og:description" content="Aplicações web rápidas, sistemas sob medida e automações que transformam operações."/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:image" content="imagens/Lucas.jpg"/>
-  <title>Lucas Teles Ericeira — Engenharia de Software & Sistemas Web</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"/>
-  <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.x.x/dist/cdn.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Teles Ericeira — Sistemas Web, APIs e Automação Linux</title>
+  <meta name="description" content="Desenvolvedor em São Luís - MA. Aplicações em Vue 3 e Quasar, APIs em WordPress Headless, automações com n8n e utilitários Python/PyQt5 para Linux." />
+
+  <!-- Canonical & Indexing -->
+  <link rel="canonical" href="https://lucasericeira.com/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Local SEO & Geotagging (São Luís, Maranhão) -->
+  <meta name="geo.region" content="BR-MA" />
+  <meta name="geo.placename" content="São Luís" />
+  <meta name="geo.position" content="-2.5307;-44.3068" />
+  <meta name="ICBM" content="-2.5307, -44.3068" />
+
+  <!-- OpenGraph / Social Media -->
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Lucas Teles Ericeira — Sistemas Web, APIs e Automação Linux" />
+  <meta property="og:description" content="Aplicações em Vue 3 e Quasar, backends em WordPress Headless, automações n8n e ferramentas desktop em Python para operação real." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lucasericeira.com/" />
+  <meta property="og:image" content="https://lucasericeira.com/imagens/Lucas.jpg" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@lucas_ericeira" />
+  <meta name="twitter:creator" content="@lucas_ericeira" />
+  <meta name="twitter:title" content="Lucas Teles Ericeira — Sistemas Web, APIs e Automação Linux" />
+  <meta name="twitter:description" content="Aplicações em Vue 3 e Quasar, backends em WordPress Headless, automações n8n e ferramentas Python/PyQt5." />
+  <meta name="twitter:image" content="https://lucasericeira.com/imagens/Lucas.jpg" />
+
+  <!-- GEO & Semantic Web: Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://lucasericeira.com/#person",
+        "name": "Lucas Teles Ericeira",
+        "url": "https://lucasericeira.com",
+        "image": "https://lucasericeira.com/imagens/Lucas.jpg",
+        "jobTitle": "Desenvolvedor Web e Automação Linux",
+        "description": "Desenvolvedor em São Luís - MA com foco em Vue 3, Quasar Framework, TypeScript, WordPress Headless, automações com n8n e ferramentas desktop em Python/PyQt5.",
+        "sameAs": [
+          "https://github.com/LucasTelesEriceira",
+          "https://www.linkedin.com/in/lucas-ericeira-73983010b/",
+          "https://twitter.com/lucas_ericeira"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Luís",
+          "addressRegion": "MA",
+          "addressCountry": "BR"
+        },
+        "knowsAbout": [
+          "Vue.js 3",
+          "Quasar Framework",
+          "TypeScript",
+          "JavaScript",
+          "Pinia",
+          "REST APIs",
+          "Headless WordPress",
+          "Python",
+          "PyQt5",
+          "Linux CUPS",
+          "n8n",
+          "Evolution API",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://lucasericeira.com/#service",
+        "name": "Lucas Teles Ericeira",
+        "url": "https://lucasericeira.com",
+        "logo": "https://lucasericeira.com/imagens/Lucas.jpg",
+        "image": "https://lucasericeira.com/imagens/Lucas.jpg",
+        "telephone": "+5598985367084",
+        "priceRange": "$$",
+        "founder": {
+          "@id": "https://lucasericeira.com/#person"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Luís",
+          "addressRegion": "MA",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -2.5307,
+          "longitude": -44.3068
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "São Luís"
+          },
+          {
+            "@type": "City",
+            "name": "Raposa"
+          },
+          {
+            "@type": "Country",
+            "name": "Brasil"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços de Desenvolvimento Web e Automação",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Painéis e sistemas internos com Vue 3, Quasar e WordPress Headless"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Automações de atendimento e webhooks com n8n e Evolution API"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Sites estáticos em Tailwind/Alpine.js e utilitários Python/Qt para Linux"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Alpine.js CDN -->
   <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-  <style>
-    html { scroll-behavior: smooth; }
-    .anim { opacity: 0; }
-    .anim.visible { animation: fadeUp 0.6s ease forwards; }
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(24px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .delay-1 { animation-delay: 0.1s; }
-    .delay-2 { animation-delay: 0.2s; }
-    .delay-3 { animation-delay: 0.3s; }
-    ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: #0b0d14; }
-    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
-    [x-cloak] { display: none !important; }
-  </style>
-  <link href="tailwind_theme/tailwind.css" rel="stylesheet" type="text/css">
+
+  <!-- Google Fonts: DM Serif Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
   <script>
     tailwind.config = {
       theme: {
@@ -45,387 +171,586 @@
               light: '#e6f7f2',
             },
           },
+          animation: {
+            'fade-up': 'fadeUp 0.6s ease forwards',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(24px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
         },
       },
     }
   </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .anim {
+      opacity: 0;
+    }
+
+    .anim.visible {
+      opacity: 1;
+      animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .no-js .anim,
+    .anim-fallback {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .anim,
+      .anim.visible {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+      }
+    }
+
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    .delay-4 { animation-delay: 0.4s; }
+
+    [x-cloak] {
+      display: none !important;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f5f5f0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #c8c8c0;
+      border-radius: 4px;
+    }
+  </style>
 </head>
 
-<body x-data="{ lang: localStorage.getItem('lang') || 'pt', mobileMenuOpen: false, scrolled: false }" class="bg-color3-900 text-slate-300 font-sans selection:bg-secondary-400 selection:text-color3-950">
-  
-  <!-- Navigation Header -->
-  <header @scroll.window="scrolled = (window.pageYOffset > 20)" :class="scrolled ? 'bg-color3-900/80 backdrop-blur-md border-slate-800 py-3' : 'bg-transparent border-transparent py-6'" class="fixed w-full top-0 z-50 transition-all duration-500 border-b">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="flex items-center justify-between">
-        <a href="index.html" class="flex items-center gap-3 group">
-          <div class="relative">
-             <div class="absolute -inset-1 bg-gradient-to-r from-primary-500 to-secondary-500 rounded-full blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
-             <img src="imagens/Lucas.jpg" alt="Lucas Teles" class="relative w-10 h-10 rounded-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"/>
-          </div>
-          <span class="font-serif text-xl tracking-tighter text-white uppercase">Lucas Ericeira</span>
+<body class="bg-stone-50 text-gray-800 font-sans antialiased selection:bg-brand-dark selection:text-white">
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header x-data="{ mobileMenuOpen: false, scrolled: false }"
+          @scroll.window="scrolled = (window.pageYOffset > 20)"
+          class="fixed w-full top-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#" class="font-serif text-2xl text-gray-900 tracking-tight">
+        Lucas Ericeira<span class="text-brand-dark">.</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
+        <a href="#solucoes" class="hover:text-brand-dark transition-colors">Soluções</a>
+        <a href="#portfolio" class="hover:text-brand-dark transition-colors">Projetos</a>
+        <a href="#sobre" class="hover:text-brand-dark transition-colors">Sobre</a>
+        <a href="https://wa.me/5598985367084?text=Olá%20Lucas!%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+           target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 bg-brand-dark text-white px-5 py-2.5 rounded-xl hover:bg-gray-900 transition-all shadow-sm">
+          Falar no WhatsApp
         </a>
-        <nav class="hidden md:flex items-center space-x-8">
-          <a href="#cases" class="text-xs font-bold tracking-widest uppercase text-slate-400 hover:text-secondary-400 transition-colors" x-text="lang === 'pt' ? 'Estudos de Caso' : 'Case Studies'">Estudos de Caso</a>
-          <a href="#especialidades" class="text-xs font-bold tracking-widest uppercase text-slate-400 hover:text-secondary-400 transition-colors" x-text="lang === 'pt' ? 'Especialidades' : 'Specialties'">Especialidades</a>
-          <a href="#sobre" class="text-xs font-bold tracking-widest uppercase text-slate-400 hover:text-secondary-400 transition-colors" x-text="lang === 'pt' ? 'Sobre' : 'About'">Sobre</a>
-          <button @click="lang = (lang === 'pt' ? 'en' : 'pt'); localStorage.setItem('lang', lang)" type="button" class="cursor-pointer px-3 py-1 text-xs font-bold uppercase tracking-wider text-slate-300 border border-slate-700 rounded-full hover:border-secondary-400 hover:text-secondary-400 transition-colors flex items-center gap-1.5" title="Alternar idioma">
-            <span x-text="lang === 'pt' ? '🇧🇷 PT' : '🇺🇸 EN'" class="font-bold">🇧🇷 PT</span>
-          </button>
-          <a href="https://wa.me/5598985367084?text=Olá,%20Lucas!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" class="relative group px-6 py-2.5">
-            <span class="absolute inset-0 w-full h-full transition duration-300 ease-out transform -translate-x-1 -translate-y-1 bg-primary-600 group-hover:translate-x-0 group-hover:translate-y-0"></span>
-            <span class="absolute inset-0 w-full h-full border-2 border-white"></span>
-            <span class="relative text-xs font-bold tracking-widest uppercase text-white" x-text="lang === 'pt' ? 'Iniciar Projeto' : 'Start a Project'">Iniciar Projeto</span>
-          </a>
-        </nav>
-        <button @click="mobileMenuOpen = !mobileMenuOpen" type="button" class="cursor-pointer p-2 text-white md:hidden" aria-label="Abrir menu">
-          <svg x-show="!mobileMenuOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-          <svg x-cloak x-show="mobileMenuOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
-          </svg>
-        </button>
-      </div>
+      </nav>
+
+      <!-- Mobile Button -->
+      <button @click="mobileMenuOpen = !mobileMenuOpen"
+              type="button"
+              aria-label="Abrir menu de navegação"
+              :aria-expanded="mobileMenuOpen.toString()"
+              class="md:hidden text-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark rounded-lg p-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          <path x-cloak x-show="mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
     </div>
-    <div x-cloak x-show="mobileMenuOpen" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 -translate-y-4" x-transition:enter-end="opacity-100 translate-y-0" class="absolute bg-color3-900 border-b border-slate-800 md:hidden shadow-2xl w-full">
-      <div class="px-6 py-8 space-y-6 flex flex-col text-center items-center">
-        <a @click="mobileMenuOpen = false" href="#cases" class="text-lg font-bold tracking-widest uppercase text-slate-400 hover:text-secondary-400" x-text="lang === 'pt' ? 'Estudos de Caso' : 'Case Studies'">Estudos de Caso</a>
-        <a @click="mobileMenuOpen = false" href="#especialidades" class="text-lg font-bold tracking-widest uppercase text-slate-400 hover:text-secondary-400" x-text="lang === 'pt' ? 'Especialidades' : 'Specialties'">Especialidades</a>
-        <a @click="mobileMenuOpen = false" href="#sobre" class="text-lg font-bold tracking-widest uppercase text-slate-400 hover:text-secondary-400" x-text="lang === 'pt' ? 'Sobre' : 'About'">Sobre</a>
-        <button @click="lang = (lang === 'pt' ? 'en' : 'pt'); localStorage.setItem('lang', lang)" type="button" class="px-4 py-2 text-sm font-bold uppercase tracking-wider text-slate-300 border border-slate-700 rounded-full hover:border-secondary-400 hover:text-secondary-400 transition-colors flex items-center gap-2">
-          <span x-text="lang === 'pt' ? 'Mudar para 🇺🇸 EN' : 'Switch to 🇧🇷 PT'">Mudar para 🇺🇸 EN</span>
-        </button>
-        <a @click="mobileMenuOpen = false" href="https://wa.me/5598985367084?text=Olá,%20Lucas!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" class="text-lg font-bold tracking-widest uppercase text-primary-400" x-text="lang === 'pt' ? 'Iniciar Projeto' : 'Start a Project'">Iniciar Projeto</a>
-      </div>
+
+    <!-- Mobile Menu -->
+    <div x-cloak
+         x-show="mobileMenuOpen"
+         x-transition
+         class="md:hidden bg-white border-b border-gray-100 px-6 py-6 flex flex-col gap-4 text-center">
+      <a href="#solucoes" @click="mobileMenuOpen = false" class="py-2 text-gray-700 font-medium">Soluções</a>
+      <a href="#portfolio" @click="mobileMenuOpen = false" class="py-2 text-gray-700 font-medium">Projetos</a>
+      <a href="#sobre" @click="mobileMenuOpen = false" class="py-2 text-gray-700 font-medium">Sobre</a>
+      <a href="https://wa.me/5598985367084?text=Olá%20Lucas!%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+         target="_blank" rel="noopener"
+         class="bg-brand-dark text-white py-3 rounded-xl font-medium">
+        Falar no WhatsApp
+      </a>
     </div>
   </header>
 
-  <!-- 1. Hero Section -->
-  <section class="relative min-h-screen flex items-center justify-center overflow-hidden w-full pt-20">
-    <div class="absolute inset-0 z-0">
-      <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,#10b98122,transparent_70%)]"></div>
-      <div class="absolute inset-0 bg-[linear-gradient(to_right,#1f293708_1px,transparent_1px),linear-gradient(to_bottom,#1f293708_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)]"></div>
-    </div>
-    
-    <div class="max-w-7xl mx-auto px-6 relative z-10 py-20 grid lg:grid-cols-12 gap-12 items-center" x-data="{ revealed: false }" x-init="setTimeout(() => revealed = true, 100)">
-      <div class="lg:col-span-7">
-        <div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full border border-primary-500/30 bg-primary-500/10 mb-8 backdrop-blur-md transition-all duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span class="text-[11px] font-bold tracking-[0.2em] uppercase text-primary-400" x-text="lang === 'pt' ? 'Engenharia de Software & Sistemas Web' : 'Software Engineering & Web Systems'">Engenharia de Software & Sistemas Web</span>
+
+  <main>
+    <!-- ============================================================
+         1. HERO
+    ============================================================ -->
+    <section class="pt-36 pb-20 md:pt-44 md:pb-28 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+
+        <div class="anim inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-light text-brand-dark text-[11px] sm:text-xs font-semibold uppercase tracking-wide sm:tracking-wider mb-6">
+          <span class="w-2 h-2 rounded-full bg-brand-dark animate-pulse shrink-0" aria-hidden="true"></span>
+          São Luís, MA · Atendimento no Brasil
         </div>
-        
-        <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-white uppercase italic tracking-tighter leading-[0.88] mb-8">
-          <span class="block overflow-hidden">
-            <span class="inline-block transition-transform duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'translate-y-0' : 'translate-y-full'" x-text="lang === 'pt' ? 'Aplicações Rápidas.' : 'High-Performance.'">Aplicações Rápidas.</span>
-          </span>
-          <span class="block overflow-hidden text-transparent bg-clip-text bg-gradient-to-r from-primary-400 via-secondary-300 to-primary-500">
-            <span class="inline-block transition-transform duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'translate-y-0' : 'translate-y-full'" x-text="lang === 'pt' ? 'Sistemas Sob Medida.' : 'Custom Web Apps.'">Sistemas Sob Medida.</span>
-          </span>
+
+        <h1 class="anim font-serif text-4xl sm:text-5xl md:text-6xl text-gray-900 leading-tight mb-8">
+          Sistemas web, APIs e automações Linux <span class="italic text-brand-dark">para operação real.</span>
         </h1>
-        
-        <p class="leading-relaxed max-w-xl mb-12 text-lg text-slate-400 md:text-xl font-light transition-all duration-1000 delay-300 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'" x-text="lang === 'pt' ? 'Especialista em Vue 3, Quasar Framework, TypeScript e soluções desktop Linux. Transformo operações manuais e ideias de produto em softwares escaláveis.' : 'Specialist in Vue 3, Quasar Framework, TypeScript, and Linux desktop solutions. Turning manual workflows into scalable, automated products.'">
-          Especialista em Vue 3, Quasar Framework, TypeScript e soluções desktop Linux. Transformo operações manuais e ideias de produto em softwares escaláveis.
+
+        <p class="anim delay-1 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
+          Construo aplicações em <strong>Vue 3 e Quasar</strong>, backends em <strong>WordPress Headless</strong> e ferramentas desktop em <strong>Python</strong> para substituir planilhas, papel e retrabalho de equipe.
         </p>
-        
-        <div class="flex flex-col sm:flex-row gap-6 transition-all duration-1000 delay-500 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'">
-          <a href="https://wa.me/5598985367084?text=Olá,%20Lucas!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20um%20orçamento%20para%20um%20projeto." target="_blank" rel="noopener" class="bg-primary-600 duration-200 ease-out flex group overflow-hidden px-8 py-4 relative transition-transform">
-            <span class="absolute inset-0 w-0 bg-white transition-all duration-300 ease-out group-hover:w-full"></span>
-            <span class="flex font-bold gap-3 items-center relative text-sm text-white tracking-widest uppercase group-hover:text-color3-950">
-              <span x-text="lang === 'pt' ? 'Iniciar um Projeto' : 'Start a Project'">Iniciar um Projeto</span>
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"/>
-              </svg>
-            </span>
+
+        <div class="anim delay-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://wa.me/5598985367084?text=Olá%20Lucas!%20Gostaria%20de%20conversar%20sobre%20um%20projeto."
+             target="_blank" rel="noopener"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-dark text-white font-medium px-8 py-4 rounded-xl hover:bg-gray-900 transition-all shadow-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.826L0 24l6.335-1.502A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.882 9.882 0 0 1-5.034-1.378l-.36-.214-3.742.888.948-3.637-.235-.374A9.862 9.862 0 0 1 2.106 12C2.106 6.53 6.53 2.106 12 2.106S21.894 6.53 21.894 12 17.47 21.894 12 21.894z"/>
+            </svg>
+            Conversar sobre um projeto
           </a>
-          <a href="#cases" class="group px-8 py-4 border border-slate-700 hover:border-secondary-500 transition-colors duration-300 flex items-center justify-center">
-            <span class="text-sm font-bold tracking-widest uppercase text-slate-300 group-hover:text-secondary-400" x-text="lang === 'pt' ? 'Ver Estudos de Caso' : 'View Case Studies'">Ver Estudos de Caso</span>
+          <a href="#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-gray-300 bg-white text-gray-700 font-medium px-8 py-4 rounded-xl hover:border-gray-500 hover:text-gray-900 transition-colors">
+            Ver projetos em produção
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
           </a>
         </div>
+
       </div>
-      
-      <div class="lg:col-span-5 relative hidden lg:block transition-all duration-1000 delay-700 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-x-0 scale-100' : 'opacity-0 translate-x-12 scale-95'">
-        <div class="absolute -inset-4 bg-gradient-to-tr from-primary-500/20 to-secondary-500/20 blur-3xl opacity-50"></div>
-        <div class="relative aspect-square border border-slate-800 bg-color3-800/50 backdrop-blur-sm p-4 overflow-hidden group">
-          <div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-50"></div>
-          <img src="imagens/Lucas.jpg" alt="Lucas Teles Ericeira" class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000"/>
-          <div class="absolute bottom-6 left-6 right-6 p-6 border border-white/10 bg-color3-950/85 backdrop-blur-md">
-             <div class="flex justify-between items-end">
-               <div>
-                 <p class="text-[10px] font-bold tracking-widest uppercase text-primary-400 mb-1" x-text="lang === 'pt' ? 'Engenharia de Software' : 'Software Engineering'">Engenharia de Software</p>
-                 <h3 class="font-serif text-2xl text-white uppercase italic">Lucas Ericeira</h3>
-               </div>
-               <div class="text-right">
-                 <p class="text-[10px] font-bold tracking-widest uppercase text-slate-500 mb-1" x-text="lang === 'pt' ? 'Stack Principal' : 'Core Stack'">Stack Principal</p>
-                 <p class="text-xs text-white uppercase">Quasar / Vue 3</p>
-               </div>
-             </div>
+    </section>
+
+
+    <!-- ============================================================
+         2. CONTEXTO DE ENTREGA
+    ============================================================ -->
+    <section aria-label="Contexto técnico" class="py-16 px-6 bg-white border-y border-gray-100">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center md:text-left">
+          <div class="anim">
+            <p class="font-serif text-3xl md:text-4xl text-gray-900">Desde 2021</p>
+            <p class="text-sm text-gray-600 mt-2 font-medium leading-relaxed">Projetos em produção para escolas, ONGs, comércios e operações locais.</p>
+          </div>
+          <div class="anim delay-1">
+            <p class="font-serif text-3xl md:text-4xl text-gray-900">Web &amp; SaaS</p>
+            <p class="text-sm text-gray-600 mt-2 font-medium leading-relaxed">Interfaces e painéis internos em Vue 3, Quasar, TypeScript e Pinia.</p>
+          </div>
+          <div class="anim delay-2">
+            <p class="font-serif text-3xl md:text-4xl text-gray-900">Linux &amp; CUPS</p>
+            <p class="text-sm text-gray-600 mt-2 font-medium leading-relaxed">Utilitários Python/PyQt5 e scripts de rede integrados ao sistema operacional.</p>
+          </div>
+          <div class="anim delay-3">
+            <p class="font-serif text-3xl md:text-4xl text-gray-900">Entrega direta</p>
+            <p class="text-sm text-gray-600 mt-2 font-medium leading-relaxed">Diagnóstico, código, implantação e suporte direto com quem desenvolveu.</p>
           </div>
         </div>
       </div>
-    </div>
-    
-    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 anim">
-      <span class="text-[10px] font-bold tracking-[0.3em] uppercase text-slate-500 [writing-mode:vertical-lr]" x-text="lang === 'pt' ? 'Rolar' : 'Scroll'">Rolar</span>
-      <div class="w-px h-12 bg-gradient-to-b from-primary-500 to-transparent"></div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 2. Seção de Estudos de Caso (Cases) -->
-  <section id="cases" class="py-32 w-full bg-color3-950 relative border-t border-slate-800/80">
-    <div class="max-w-7xl mx-auto px-6" x-data="{ revealed: false }" x-intersect.once.margin.0px.0px.-15%.0px="revealed = true">
-      
-      <div class="mb-20 text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary-500/30 bg-primary-500/10 mb-4">
-          <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary-400" x-text="lang === 'pt' ? 'Resultados Comprovados' : 'Proven Track Record'">Resultados Comprovados</span>
-        </div>
-        <h2 class="font-serif text-5xl md:text-7xl text-white uppercase italic mb-4 transition-all duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'" x-text="lang === 'pt' ? 'Estudos de Caso' : 'Case Studies'">Estudos de Caso</h2>
-        <p class="text-slate-500 max-w-xl mx-auto uppercase tracking-[0.2em] text-xs font-bold transition-all duration-1000 delay-200 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'" x-text="lang === 'pt' ? 'Softwares em produção gerando impacto real em operações e negócios' : 'Production-grade software delivering real business impact'">Softwares em produção gerando impacto real em operações e negócios</p>
-      </div>
 
-      <!-- Grid 2x2 com os 4 Cases Centrais -->
-      <div class="grid md:grid-cols-2 gap-8">
-        
-        <!-- Case 1: Ericeira Designer -->
-        <div class="group bg-color3-900 border border-slate-800 p-8 md:p-10 transition-all duration-500 hover:border-primary-500/40 hover:bg-primary-950/10 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-6">
-              <span class="text-[10px] font-bold uppercase tracking-widest text-primary-400 bg-primary-500/10 border border-primary-500/20 px-3 py-1 rounded-full">SaaS / Gestão</span>
-              <span class="text-xs text-slate-500 font-mono">Quasar • Vue 3 • REST API</span>
+    <!-- ============================================================
+         3. SOLUÇÕES
+    ============================================================ -->
+    <section id="solucoes" class="scroll-mt-24 py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+
+        <p class="anim text-xs font-semibold tracking-widest text-brand-dark uppercase mb-3">O que eu construo</p>
+        <h2 class="anim font-serif text-3xl sm:text-4xl text-gray-900 mb-14">Do painel administrativo ao servidor de impressão da rede</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <!-- Card 1 -->
+          <div class="anim delay-1 p-8 bg-white border border-gray-200/80 rounded-2xl hover:border-brand/40 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center mb-6 text-brand-dark">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 class="font-bold text-xl text-gray-900 mb-3">Painéis e sistemas internos</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                Substituo controles em papel e planilhas soltas por sistemas web com login, permissões por perfil e fluxo de trabalho sob medida para o dia a dia da equipe.
+              </p>
             </div>
-            <h3 class="font-serif text-3xl text-white uppercase italic mb-4 group-hover:text-primary-300 transition-colors">Ericeira Designer</h3>
-            <p class="text-slate-400 leading-relaxed font-light text-sm mb-6" x-text="lang === 'pt' ? 'Plataforma web integrada de agendamento de clientes e controle financeiro completo. Eliminou faltas (no-show) e centralizou 100% das receitas e despesas em dashboards em tempo real.' : 'Full web platform for client scheduling and financial management. Eliminated no-shows and centralized 100% of cash flow in real-time dashboards.'">
-              Plataforma web integrada de agendamento de clientes e controle financeiro completo. Eliminou faltas (no-show) e centralizou 100% das receitas e despesas em dashboards em tempo real.
-            </p>
+            <span class="text-xs font-semibold text-brand-dark">Vue 3 · Quasar · TypeScript · Pinia</span>
           </div>
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs uppercase tracking-wider text-slate-500" x-text="lang === 'pt' ? 'Impacto: Previsibilidade & Retenção' : 'Impact: Predictability & Retention'">Impacto: Previsibilidade & Retenção</span>
-            <span class="text-primary-400 text-sm font-bold">→</span>
-          </div>
-        </div>
 
-        <!-- Case 2: Instituto AMA -->
-        <div class="group bg-color3-900 border border-slate-800 p-8 md:p-10 transition-all duration-500 hover:border-secondary-500/40 hover:bg-secondary-950/10 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-6">
-              <span class="text-[10px] font-bold uppercase tracking-widest text-secondary-400 bg-secondary-500/10 border border-secondary-500/20 px-3 py-1 rounded-full">Design System & B2B</span>
-              <span class="text-xs text-slate-500 font-mono">Vue 3 • Design System • Web App</span>
+          <!-- Card 2 -->
+          <div class="anim delay-2 p-8 bg-white border border-gray-200/80 rounded-2xl hover:border-brand/40 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center mb-6 text-brand-dark">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <h3 class="font-bold text-xl text-gray-900 mb-3">Automações e WhatsApp</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                Conecto formulários, planilhas e sistemas internos a fluxos no <strong>n8n</strong>, webhooks e <strong>Evolution API</strong> para tirar tarefas repetitivas da mão da equipe.
+              </p>
             </div>
-            <h3 class="font-serif text-3xl text-white uppercase italic mb-4 group-hover:text-secondary-300 transition-colors">Instituto AMA</h3>
-            <p class="text-slate-400 leading-relaxed font-light text-sm mb-6" x-text="lang === 'pt' ? 'Ecossistema web completo com Design System rigoroso e aplicação para membros. Elevou o padrão visual institucional, destravando captação de parceiros e modernizando a comunicação com associados.' : 'Complete web ecosystem with a strict Design System and member portal. Elevated institutional authority, unlocking corporate partnerships and streamlined member support.'">
-              Ecossistema web completo com Design System rigoroso e aplicação para membros. Elevou o padrão visual institucional, destravando captação de parceiros e modernizando a comunicação com associados.
-            </p>
+            <span class="text-xs font-semibold text-brand-dark">n8n · REST APIs · Webhooks · Evolution API</span>
           </div>
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs uppercase tracking-wider text-slate-500" x-text="lang === 'pt' ? 'Impacto: Credibilidade Institucional' : 'Impact: Institutional Authority'">Impacto: Credibilidade Institucional</span>
-            <span class="text-secondary-400 text-sm font-bold">→</span>
-          </div>
-        </div>
 
-        <!-- Case 3: EBD Manager -->
-        <div class="group bg-color3-900 border border-slate-800 p-8 md:p-10 transition-all duration-500 hover:border-primary-500/40 hover:bg-primary-950/10 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-6">
-              <span class="text-[10px] font-bold uppercase tracking-widest text-primary-400 bg-primary-500/10 border border-primary-500/20 px-3 py-1 rounded-full">Transformação Digital</span>
-              <span class="text-xs text-slate-500 font-mono">Quasar • Cloud DB • Relatórios</span>
+          <!-- Card 3 -->
+          <div class="anim delay-3 p-8 bg-white border border-gray-200/80 rounded-2xl hover:border-brand/40 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center mb-6 text-brand-dark">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" />
+                </svg>
+              </div>
+              <h3 class="font-bold text-xl text-gray-900 mb-3">Sites leves e desktop Linux</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                Publico portais estáticos rápidos em Tailwind e Alpine.js, APIs em <strong>WordPress Headless</strong> e ferramentas em <strong>Python/Qt</strong> para resolver gargalos de ambiente Linux.
+              </p>
             </div>
-            <h3 class="font-serif text-3xl text-white uppercase italic mb-4 group-hover:text-primary-300 transition-colors">EBD Manager</h3>
-            <p class="text-slate-400 leading-relaxed font-light text-sm mb-6" x-text="lang === 'pt' ? 'Digitalização total de registros de presença e matrículas que antes dependiam de cadernos de papel e planilhas soltas. Economia estimada de mais de 20 horas mensais com relatórios automáticos em 1 clique.' : 'Full digital migration of attendance and student records from paper logs. Saves 20+ hours of monthly manual administrative work with 1-click reports.'">
-              Digitalização total de registros de presença e matrículas que antes dependiam de cadernos de papel e planilhas soltas. Economia estimada de mais de 20 horas mensais com relatórios automáticos em 1 clique.
-            </p>
+            <span class="text-xs font-semibold text-brand-dark">Tailwind · Alpine.js · Headless WP · Python/Qt</span>
           </div>
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs uppercase tracking-wider text-slate-500" x-text="lang === 'pt' ? 'Impacto: -20h/mês de Trabalho Manual' : 'Impact: -20h/month of Manual Work'">Impacto: -20h/mês de Trabalho Manual</span>
-            <span class="text-primary-400 text-sm font-bold">→</span>
-          </div>
-        </div>
 
-        <!-- Case 4: Gerenciador de Impressões Pro -->
-        <div class="group bg-color3-900 border border-slate-800 p-8 md:p-10 transition-all duration-500 hover:border-secondary-500/40 hover:bg-secondary-950/10 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-6">
-              <span class="text-[10px] font-bold uppercase tracking-widest text-secondary-400 bg-secondary-500/10 border border-secondary-500/20 px-3 py-1 rounded-full">Desktop & Linux</span>
-              <span class="text-xs text-slate-500 font-mono">Python • Qt • CUPS • AppImage</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         4. PORTFÓLIO (PROJETOS REAIS)
+    ============================================================ -->
+    <section id="portfolio" class="scroll-mt-24 py-24 px-6 bg-white border-y border-gray-100">
+      <div class="max-w-6xl mx-auto">
+
+        <p class="anim text-xs font-semibold tracking-widest text-brand-dark uppercase mb-3">Projetos em produção</p>
+        <h2 class="anim font-serif text-3xl sm:text-4xl text-gray-900 mb-4">O que foi construído e para qual problema</h2>
+        <p class="anim text-gray-600 mb-14 max-w-2xl">
+          Cada projeto abaixo nasceu de uma operação específica: impressão escolar em rede Linux, romaneio de carga, portal de transparência e formatação de mensagens para WhatsApp.
+        </p>
+
+        <!-- Case Principal em Destaque -->
+        <article class="anim delay-1 bg-stone-50 border border-gray-200/90 rounded-2xl overflow-hidden hover:border-brand/40 hover:shadow-lg transition-all mb-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+
+            <div class="lg:col-span-6 p-8 md:p-10 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                  <span class="text-xs font-bold text-brand-dark bg-brand-light px-3 py-1 rounded-full uppercase tracking-wider">Desktop &amp; Linux CUPS</span>
+                  <span class="text-xs text-gray-600 font-medium">Case em destaque</span>
+                </div>
+
+                <h3 class="font-bold text-2xl sm:text-3xl text-gray-900 mb-5">Gerenciador de Impressões Pro</h3>
+
+                <div class="space-y-4 text-sm text-gray-600 leading-relaxed mb-6">
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-gray-900 mb-1">O problema antes</p>
+                    <p>
+                      Em escolas e gráficas com Linux, imprimir apostilas e murais esbarrava em drivers de rede (Brother, Epson e HP) que ignoravam múltiplas cópias no CUPS, além de exigir conversão manual de arquivos do Office e cálculo de papel sem previsão de custo.
+                    </p>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-gray-900 mb-1">O que construí</p>
+                    <p>
+                      Aplicação desktop em Python 3 e PyQt5 integrada ao CUPS. Converte documentos (.docx, .odt, .xlsx, .pptx) em PDF via LibreOffice em segundo plano, monta apostilas 2-em-1 frente e verso, divide cartazes (2x2 a 4x4) com sobreposição ajustável, espelha artes para sublimação, rasteriza a 300 DPI para evitar fontes quebradas e duplica cópias direto no PDF antes do envio à fila. Antes de imprimir, estima o gasto em folhas e o custo em reais.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-6">
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Python 3</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">PyQt5</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Linux CUPS</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">LibreOffice</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">AppImage</span>
+                </div>
+              </div>
+
+              <div>
+                <a href="https://github.com/LucasTelesEriceira/gerenciador-impressoes" target="_blank" rel="noopener" class="text-sm font-semibold text-brand-dark hover:underline inline-flex items-center gap-1.5">
+                  Ver código no GitHub →
+                </a>
+              </div>
             </div>
-            <h3 class="font-serif text-3xl text-white uppercase italic mb-4 group-hover:text-secondary-300 transition-colors">Gerenciador de Impressões</h3>
-            <p class="text-slate-400 leading-relaxed font-light text-sm mb-6" x-text="lang === 'pt' ? 'Aplicação nativa para Linux integrada diretamente ao CUPS e hardware. Solucionou filas travadas e descontrole de custos de papel, viabilizando a migração de empresas para Linux sem fricção técnica.' : 'Native Linux desktop application integrated with CUPS and hardware. Solved stuck queues and printing costs, making Linux migration smooth for organizations.'">
-              Aplicação nativa para Linux integrada diretamente ao CUPS e hardware. Solucionou filas travadas e descontrole de custos de papel, viabilizando a migração de empresas para Linux sem fricção técnica.
-            </p>
+
+            <div class="lg:col-span-6 bg-gray-900 p-4 md:p-6 flex items-center justify-center border-t lg:border-t-0 lg:border-l border-gray-200/80">
+              <figure class="w-full">
+                <div class="rounded-xl overflow-hidden border border-gray-700/80 shadow-xl bg-gray-950">
+                  <img src="imagens/print-impressora.webp"
+                       alt="Tela principal do Gerenciador Avançado de Impressão mostrando seleção de arquivo ODT, opções de espelhamento, margens, estimativa de folhas/custo e pré-visualização da folha"
+                       class="w-full h-auto block"
+                       loading="eager" />
+                </div>
+                <figcaption class="text-xs text-gray-300 mt-3 text-center">
+                  Interface desktop em PyQt5 com pré-visualização, cálculo de folhas e custo em tempo real.
+                </figcaption>
+              </figure>
+            </div>
+
           </div>
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs uppercase tracking-wider text-slate-500" x-text="lang === 'pt' ? 'Impacto: Migração Segura para Linux' : 'Impact: Safe Linux Migration'">Impacto: Migração Segura para Linux</span>
-            <span class="text-secondary-400 text-sm font-bold">→</span>
-          </div>
+        </article>
+
+        <!-- Outros 3 Cases (Grid 3 colunas com espaço pronto para prints) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- Case 2: Gestão Frangos -->
+          <article class="anim delay-2 bg-stone-50 border border-gray-200/90 rounded-2xl overflow-hidden hover:border-brand/40 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <!-- Espaço pronto para screenshot real:
+                   Substituir o bloco abaixo por:
+                   <img src="imagens/print-granja.webp" alt="Painel de notas e romaneios do sistema Gestão Frangos" class="w-full h-full object-cover object-top" loading="lazy" /> -->
+              <div class="aspect-[16/10] bg-gray-100 border-b border-gray-200/90 p-5 flex flex-col justify-between">
+                <div class="flex items-center justify-between text-xs text-gray-600 font-mono">
+                  <span class="px-2 py-0.5 rounded bg-white border border-gray-200">/json/api/v1/</span>
+                  <span>Quasar + Pinia</span>
+                </div>
+                <div class="rounded-lg border border-dashed border-gray-300 bg-white/80 p-4 text-center">
+                  <p class="text-xs font-semibold text-gray-700">Módulos do sistema</p>
+                  <p class="text-xs text-gray-600 mt-1">Notas · Romaneios · Taras · Estoque · Relatórios</p>
+                </div>
+                <p class="text-[11px] text-gray-600 font-mono text-right">imagens/print-granja.webp</p>
+              </div>
+
+              <div class="p-7">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="text-xs font-bold text-brand-dark bg-brand-light px-3 py-1 rounded-full uppercase tracking-wider">Web App B2B</span>
+                  <span class="text-xs text-gray-600 font-medium">Headless WP</span>
+                </div>
+                <h3 class="font-bold text-xl text-gray-900 mb-3">Sistema de Romaneios &amp; Gestão Agro</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                  Separa um backend headless em WordPress expondo API REST (<code class="text-xs bg-white px-1.5 py-0.5 rounded border border-gray-200">/json/api/v1/</code>) de um frontend em Quasar e Vue 3 com Pinia. Controla notas fiscais por estágio (pedido, produção, entregue), estoque, cálculo de taras e agrupamento em romaneios de carga, travando edições depois que o carregamento é fechado.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Quasar 2</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Vue 3</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Pinia</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">WordPress REST</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-7 pb-7 pt-2">
+              <a href="https://github.com/LucasTelesEriceira/gestao-frangos" target="_blank" rel="noopener" class="text-sm font-semibold text-brand-dark hover:underline inline-flex items-center gap-1.5">
+                Ver arquitetura no GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 3: Instituto AMA -->
+          <article class="anim delay-3 bg-stone-50 border border-gray-200/90 rounded-2xl overflow-hidden hover:border-brand/40 hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="aspect-[16/10] bg-stone-100 border-b border-gray-200/90 overflow-hidden">
+                <img src="imagens/print-ama.webp"
+                     alt="Página inicial do portal institucional Instituto AMA com galeria de ações comunitárias"
+                     class="w-full h-full object-cover object-top"
+                     loading="lazy" />
+              </div>
+
+              <div class="p-7">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="text-xs font-bold text-brand-dark bg-brand-light px-3 py-1 rounded-full uppercase tracking-wider">Institucional</span>
+                  <span class="text-xs text-gray-600 font-medium">Em Produção</span>
+                </div>
+                <h3 class="font-bold text-xl text-gray-900 mb-3">Portal Institucional Instituto AMA</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                  Portal oficial de uma organização da sociedade civil no Itaqui-Bacanga, em São Luís/MA, pensado para carregar rápido e facilitar a prestação de contas. Feito em HTML semântico, Tailwind CSS, Alpine.js, imagens em WebP e formulários via Netlify Forms, com central de notícias filtrável por projeto, documentos em PDF e página LGPD.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Tailwind CSS</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Alpine.js</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">WebP</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Netlify Forms</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-7 pb-7 pt-2 flex flex-wrap items-center gap-4">
+              <a href="https://institutoama10.com.br" target="_blank" rel="noopener" class="text-sm font-semibold text-brand-dark hover:underline inline-flex items-center gap-1.5">
+                Acessar site no ar →
+              </a>
+              <a href="https://github.com/LucasTelesEriceira/instituto-ama-website" target="_blank" rel="noopener" class="text-sm font-medium text-gray-700 hover:text-gray-900 hover:underline">
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 4: ZapMarkdown Studio 2.0 -->
+          <article class="anim delay-4 bg-stone-50 border border-gray-200/90 rounded-2xl overflow-hidden hover:border-brand/40 hover:shadow-lg transition-all flex flex-col justify-between md:col-span-2 lg:col-span-1">
+            <div>
+              <div class="aspect-[16/10] bg-gray-950 border-b border-gray-200/90 overflow-hidden">
+                <img src="imagens/print-zapmarkdown.webp"
+                     alt="Editor Markdown e simulador de WhatsApp do ZapMarkdown Studio 2.0"
+                     class="w-full h-full object-cover object-top"
+                     loading="lazy" />
+              </div>
+
+              <div class="p-7">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="text-xs font-bold text-brand-dark bg-brand-light px-3 py-1 rounded-full uppercase tracking-wider">Automação &amp; APIs</span>
+                  <span class="text-xs text-gray-600 font-medium">Ao Vivo</span>
+                </div>
+                <h3 class="font-bold text-xl text-gray-900 mb-3">ZapMarkdown Studio 2.0</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                  Ferramenta web criada para corrigir textos de IA (ChatGPT, Gemini, Claude) e tabelas em Markdown que chegam quebrados no WhatsApp. Limpa saudações automáticas em um clique, converte tabelas em árvores legíveis no celular ou blocos ASCII, mostra o resultado num simulador fiel do WhatsApp (até 4.096 caracteres) e envia via n8n ou Evolution API.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">JavaScript</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">n8n Webhook</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Evolution API</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Simulador</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-7 pb-7 pt-2 flex flex-wrap items-center gap-4">
+              <a href="https://zapmarkdown.netlify.app" target="_blank" rel="noopener" class="text-sm font-semibold text-brand-dark hover:underline inline-flex items-center gap-1.5">
+                Abrir ferramenta ao vivo →
+              </a>
+              <a href="https://github.com/LucasTelesEriceira/markdown-to-whatsapp" target="_blank" rel="noopener" class="text-sm font-medium text-gray-700 hover:text-gray-900 hover:underline">
+                GitHub
+              </a>
+            </div>
+          </article>
+
         </div>
 
       </div>
+    </section>
 
-      <div class="mt-16 text-center">
-        <a href="https://wa.me/5598985367084?text=Olá,%20Lucas!%20Vi%20seus%20estudos%20de%20caso%20e%20gostaria%20de%20um%20diagnóstico%20para%20minha%20empresa." target="_blank" rel="noopener" class="inline-flex items-center gap-3 text-xs font-bold tracking-[0.2em] uppercase text-primary-400 hover:text-white border-b border-primary-500/50 pb-2 hover:border-white transition-all">
-          <span x-text="lang === 'pt' ? 'Precisa de uma solução sob medida? Solicite um diagnóstico' : 'Need a custom solution? Request a consultation'">Precisa de uma solução sob medida? Solicite um diagnóstico</span>
-          <span>→</span>
-        </a>
+
+    <!-- ============================================================
+         5. SOBRE MIM
+    ============================================================ -->
+    <section id="sobre" class="scroll-mt-24 py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+
+          <!-- Foto Real -->
+          <div class="anim flex justify-center">
+            <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-gray-100">
+              <img src="imagens/Lucas.jpg" alt="Foto de Lucas Teles Ericeira" class="w-full h-full object-cover" />
+            </div>
+          </div>
+
+          <!-- Descrição -->
+          <div>
+            <p class="anim text-xs font-semibold tracking-widest text-brand-dark uppercase mb-3">Sobre</p>
+            <h2 class="anim font-serif text-3xl sm:text-4xl text-gray-900 mb-6">Um desenvolvedor cuidando do problema do começo ao fim</h2>
+
+            <p class="anim delay-1 text-gray-600 leading-relaxed mb-4">
+              Sou <strong>Lucas Teles Ericeira</strong>, desenvolvedor em São Luís, MA.
+            </p>
+            <p class="anim delay-2 text-gray-600 leading-relaxed mb-8">
+              Trabalho tanto com aplicações web em Vue 3, Quasar e WordPress Headless quanto com automação e infraestrutura em Linux. Meu dia a dia é conversar com quem usa o sistema, entender onde o processo trava e entregar uma ferramenta que funcione na prática, seja um painel de romaneios ou um utilitário de impressão em escola.
+            </p>
+
+            <!-- Badges de Stack -->
+            <div class="anim delay-3 flex flex-wrap gap-2">
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">Vue.js 3</span>
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">Quasar Framework</span>
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">TypeScript</span>
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">Python &amp; PyQt5</span>
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">WordPress REST API</span>
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">Linux / CUPS</span>
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">Tailwind CSS</span>
+              <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 rounded-lg px-3 py-1.5">n8n</span>
+            </div>
+          </div>
+
+        </div>
       </div>
+    </section>
 
-    </div>
-  </section>
 
-  <!-- 3. Seção de Especialidades (#especialidades) -->
-  <section id="especialidades" class="py-32 w-full bg-color3-900 relative border-t border-slate-800/80">
-    <div class="max-w-7xl mx-auto px-6" x-data="{ revealed: false }" x-intersect.once.margin.0px.0px.-15%.0px="revealed = true">
-      
-      <div class="mb-20 text-center">
-        <h2 class="font-serif text-5xl md:text-7xl text-white uppercase italic mb-4 transition-all duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'" x-text="lang === 'pt' ? 'Especialidades' : 'Specialties'">Especialidades</h2>
-        <p class="text-slate-500 max-w-lg mx-auto uppercase tracking-[0.2em] text-xs font-bold transition-all duration-1000 delay-200 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'" x-text="lang === 'pt' ? 'Engenharia de precisão para produtos digitais modernos' : 'Precision engineering for modern digital products'">Engenharia de precisão para produtos digitais modernos</p>
-      </div>
+    <!-- ============================================================
+         6. CTA FINAL
+    ============================================================ -->
+    <section class="py-20 px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="anim bg-gray-900 rounded-3xl px-8 py-16 md:py-20 text-center text-white shadow-xl relative overflow-hidden">
 
-      <div class="grid md:grid-cols-3 gap-8">
-        
-        <!-- Especialidade 1 -->
-        <div class="group bg-color3-950 border border-slate-800 p-10 transition-all duration-500 hover:border-primary-500/30">
-          <div class="mb-8 text-primary-400">
-            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+          <p class="text-xs font-semibold tracking-widest text-emerald-400 uppercase mb-4">Contato</p>
+          <h2 class="font-serif text-3xl md:text-5xl mb-6 leading-tight">
+            Precisa tirar um processo do papel<br class="hidden sm:inline" /> ou colocar um sistema no ar?
+          </h2>
+          <p class="text-gray-300 mb-10 max-w-lg mx-auto text-base leading-relaxed">
+            Me mande uma mensagem explicando como a operação funciona hoje e o que precisa mudar. Eu respondo com o caminho técnico mais direto e uma estimativa de escopo.
+          </p>
+
+          <a href="https://wa.me/5598985367084?text=Olá%20Lucas!%20Vim%20pelo%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+             target="_blank" rel="noopener"
+             class="inline-flex items-center gap-3 bg-brand-dark text-white font-semibold text-base px-9 py-4 rounded-xl hover:bg-brand transition-all shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.826L0 24l6.335-1.502A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.882 9.882 0 0 1-5.034-1.378l-.36-.214-3.742.888.948-3.637-.235-.374A9.862 9.862 0 0 1 2.106 12C2.106 6.53 6.53 2.106 12 2.106S21.894 6.53 21.894 12 17.47 21.894 12 21.894z"/>
             </svg>
-          </div>
-          <h3 class="text-2xl font-serif text-white uppercase italic mb-4" x-text="lang === 'pt' ? 'Aplicações Web & SPAs' : 'Web Apps & SPAs'">Aplicações Web & SPAs</h3>
-          <p class="text-slate-400 text-sm leading-relaxed font-light mb-6" x-text="lang === 'pt' ? 'Construção de interfaces ultrarrápidas e responsivas utilizando Vue 3, Quasar Framework e Vite, com UX moderna similar a aplicativos nativos.' : 'Building high-speed responsive interfaces using Vue 3, Quasar Framework, and Vite, delivering desktop-like fluid UX.'">
-            Construção de interfaces ultrarrápidas e responsivas utilizando Vue 3, Quasar Framework e Vite, com UX moderna similar a aplicativos nativos.
-          </p>
-          <ul class="text-xs text-slate-500 space-y-2 font-mono">
-            <li>• Quasar (SPA, PWA, SSR)</li>
-            <li>• TypeScript & Pinia</li>
-            <li>• Design Systems escaláveis</li>
-          </ul>
-        </div>
+            Chamar no WhatsApp
+          </a>
 
-        <!-- Especialidade 2 -->
-        <div class="group bg-color3-950 border border-slate-800 p-10 transition-all duration-500 hover:border-secondary-500/30">
-          <div class="mb-8 text-secondary-400">
-            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
-            </svg>
-          </div>
-          <h3 class="text-2xl font-serif text-white uppercase italic mb-4" x-text="lang === 'pt' ? 'Sistemas & Automações' : 'Systems & Automations'">Sistemas & Automações</h3>
-          <p class="text-slate-400 text-sm leading-relaxed font-light mb-6" x-text="lang === 'pt' ? 'Desenvolvimento de painéis administrativos, controle financeiro, agendamentos e integrações de APIs para substituir processos manuais.' : 'Admin dashboards, financial control, scheduling engines, and API integrations to replace repetitive manual operations.'">
-            Desenvolvimento de painéis administrativos, controle financeiro, agendamentos e integrações de APIs para substituir processos manuais.
-          </p>
-          <ul class="text-xs text-slate-500 space-y-2 font-mono">
-            <li>• Dashboards e Painéis B2B</li>
-            <li>• Integrações REST & Webhooks</li>
-            <li>• Automações de Fluxo de Trabalho</li>
-          </ul>
-        </div>
-
-        <!-- Especialidade 3 -->
-        <div class="group bg-color3-950 border border-slate-800 p-10 transition-all duration-500 hover:border-primary-500/30">
-          <div class="mb-8 text-primary-400">
-            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-            </svg>
-          </div>
-          <h3 class="text-2xl font-serif text-white uppercase italic mb-4" x-text="lang === 'pt' ? 'Desktop Linux & Hardware' : 'Linux Desktop & Hardware'">Desktop Linux & Hardware</h3>
-          <p class="text-slate-400 text-sm leading-relaxed font-light mb-6" x-text="lang === 'pt' ? 'Engenharia de software para ambiente Linux, empacotamento AppImage/Debian e integração com periféricos e serviços do sistema operacional.' : 'Software engineering for Linux ecosystems, AppImage/Deb packaging, and low-level peripheral/OS service integration.'">
-            Engenharia de software para ambiente Linux, empacotamento AppImage/Debian e integração com periféricos e serviços do sistema operacional.
-          </p>
-          <ul class="text-xs text-slate-500 space-y-2 font-mono">
-            <li>• Python / Qt & Electron</li>
-            <li>• Integração CUPS / Impressoras</li>
-            <li>• Empacotamento AppImage</li>
-          </ul>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- 4. Seção Sobre Mim (#sobre) -->
-  <section id="sobre" class="py-24 w-full bg-color3-950 border-t border-slate-800/80 relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-6" x-data="{ revealed: false }" x-intersect.once.margin.0px.0px.-15%.0px="revealed = true">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div class="transition-all duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary-500/30 bg-primary-500/10 mb-6">
-            <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary-400" x-text="lang === 'pt' ? 'Sobre o Lucas' : 'About Lucas'">Sobre o Lucas</span>
-          </div>
-          <h2 class="font-serif text-4xl md:text-5xl text-white uppercase italic mb-6" x-text="lang === 'pt' ? 'Engenharia com foco em valor real' : 'Engineering focused on real business value'">Engenharia com foco em valor real</h2>
-          <p class="text-slate-400 leading-relaxed font-light mb-6" x-text="lang === 'pt' ? 'Sou Lucas Teles Ericeira, desenvolvedor de software e consultor técnico. Uno arquitetura de software sólida, rigor visual e foco em resultado para construir sistemas que realmente resolvem gargalos de negócios.' : 'I am Lucas Teles Ericeira, a software engineer and technical consultant. Combining robust architecture, visual precision, and business focus to build systems that solve real operational bottlenecks.'">
-            Sou Lucas Teles Ericeira, desenvolvedor de software e consultor técnico. Uno arquitetura de software sólida, rigor visual e foco em resultado para construir sistemas que realmente resolvem gargalos de negócios.
-          </p>
-          <p class="text-slate-400 leading-relaxed font-light mb-8" x-text="lang === 'pt' ? 'Cada projeto conta com contrato transparente, código documentado, validação em etapas e 30 dias de garantia pós-implantação para assegurar total estabilidade.' : 'Every engagement features transparent contracts, documented code, milestone validation, and a 30-day post-launch warranty.'">
-            Cada projeto conta com contrato transparente, código documentado, validação em etapas e 30 dias de garantia pós-implantação para assegurar total estabilidade.
-          </p>
-          
-          <div class="flex flex-wrap gap-4 text-xs font-mono text-slate-400">
-            <span class="px-3 py-1.5 bg-color3-900 border border-slate-800 rounded">📍 São Luís - MA (Atendimento Global)</span>
-            <span class="px-3 py-1.5 bg-color3-900 border border-slate-800 rounded">🛡️ CNPJ: 31.635.080/0001-85</span>
-          </div>
-        </div>
-        
-        <div class="grid grid-cols-2 gap-6 transition-all duration-1000 delay-300 ease-[cubic-bezier(0.16,1,0.3,1)]" :class="revealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'">
-          <div class="border border-slate-800 bg-color3-900 p-6">
-            <div class="font-serif text-3xl text-primary-400 mb-2">Quasar/Vue 3</div>
-            <p class="text-xs text-slate-400" x-text="lang === 'pt' ? 'Especialista em frontend reativo de alta complexidade e performance.' : 'Specialist in complex reactive frontend architecture and performance.'">Especialista em frontend reativo de alta complexidade e performance.</p>
-          </div>
-          <div class="border border-slate-800 bg-color3-900 p-6">
-            <div class="font-serif text-3xl text-secondary-400 mb-2" x-text="lang === 'pt' ? 'Linux & APIs' : 'Linux & APIs'">Linux & APIs</div>
-            <p class="text-xs text-slate-400" x-text="lang === 'pt' ? 'Integrações de baixo nível, servidores locais e comunicação de dados.' : 'Low-level OS integrations, local servers, and clean data contracts.'">Integrações de baixo nível, servidores locais e comunicação de dados.</p>
-          </div>
-          <div class="border border-slate-800 bg-color3-900 p-6">
-            <div class="font-serif text-3xl text-white mb-2" x-text="lang === 'pt' ? 'Garantia 30d' : '30-Day Warranty'">Garantia 30d</div>
-            <p class="text-xs text-slate-400" x-text="lang === 'pt' ? 'Suporte pós-entrega para correção e estabilidade garantida.' : 'Post-launch support ensuring rock-solid stability and zero surprises.'">Suporte pós-entrega para correção e estabilidade garantida.</p>
-          </div>
-          <div class="border border-slate-800 bg-color3-900 p-6">
-            <div class="font-serif text-3xl text-emerald-400 mb-2" x-text="lang === 'pt' ? 'B2B & SaaS' : 'B2B & SaaS'">B2B & SaaS</div>
-            <p class="text-xs text-slate-400" x-text="lang === 'pt' ? 'Visão de produto alinhada aos objetivos comerciais do cliente.' : 'Product engineering aligned directly with business revenue.'">Visão de produto alinhada aos objetivos comerciais do cliente.</p>
-          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- 5. Rodapé & Conversão -->
-  <footer class="bg-color3-950 border-t border-slate-900 px-6 py-20 w-full overflow-hidden">
-    <div class="max-w-7xl mx-auto">
-      <div class="flex flex-col lg:flex-row justify-between items-start gap-12 mb-20">
-        <div>
-           <h2 class="font-serif text-6xl md:text-8xl text-white uppercase italic leading-[0.8] mb-8" x-html="lang === 'pt' ? 'Vamos <br/> <span class=\'text-primary-500\'>Conversar.</span>' : 'Let\'s <br/> <span class=\'text-primary-500\'>Connect.</span>'">Vamos <br/> <span class="text-primary-500">Conversar.</span></h2>
-           <a href="mailto:contato@lucasteles.dev" class="text-xl md:text-2xl text-slate-400 hover:text-white transition-colors border-b border-slate-800 pb-2">contato@lucasteles.dev</a>
-        </div>
-        <div class="grid grid-cols-2 gap-20">
-           <div>
-             <h4 class="text-[10px] font-bold tracking-widest uppercase text-slate-600 mb-6" x-text="lang === 'pt' ? 'Redes Profissionais' : 'Professional'">Redes Profissionais</h4>
-             <ul class="space-y-4">
-               <li><a href="https://www.linkedin.com/in/lucas-ericeira-73983010b/" target="_blank" rel="noopener" class="text-xs uppercase tracking-widest text-slate-400 hover:text-secondary-400 transition-colors">LinkedIn</a></li>
-               <li><a href="https://github.com/lucastelesericeira" target="_blank" rel="noopener" class="text-xs uppercase tracking-widest text-slate-400 hover:text-secondary-400 transition-colors">GitHub</a></li>
-             </ul>
-           </div>
-           <div>
-             <h4 class="text-[10px] font-bold tracking-widest uppercase text-slate-600 mb-6" x-text="lang === 'pt' ? 'Contato Direto' : 'Direct Contact'">Contato Direto</h4>
-             <ul class="space-y-4">
-               <li><a href="https://wa.me/5598985367084?text=Olá,%20Lucas!%20Vim%20pelo%20seu%20site." target="_blank" rel="noopener" class="text-xs uppercase tracking-widest text-slate-400 hover:text-primary-400 transition-colors">WhatsApp</a></li>
-               <li><p class="text-xs uppercase tracking-widest text-slate-500">São Luís, MA</p></li>
-             </ul>
-           </div>
-        </div>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="border-t border-gray-200 bg-white py-10 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <p class="font-serif text-xl text-gray-900 font-bold">Lucas Teles Ericeira<span class="text-brand-dark">.</span></p>
+        <p class="text-sm text-gray-600 mt-1">Sistemas Web, APIs &amp; Automação Linux · São Luís, MA</p>
       </div>
-      <div class="flex flex-col md:flex-row items-center justify-between pt-12 border-t border-slate-900 gap-6">
-        <div class="flex flex-col md:flex-row items-center gap-2 text-center md:text-left">
-          <p class="text-[10px] tracking-[0.2em] uppercase text-slate-500">© 2026 Lucas Teles Ericeira | Ericeira Tech</p>
-          <span class="hidden md:inline text-slate-700">•</span>
-          <p class="text-[10px] tracking-[0.2em] uppercase text-slate-500">CNPJ: 31.635.080/0001-85</p>
-        </div>
-        <p class="text-[10px] tracking-[0.2em] uppercase text-slate-600" x-text="lang === 'pt' ? 'Desenvolvido com precisão e propósito' : 'Engineered with precision and purpose'">Desenvolvido com precisão e propósito</p>
+
+      <div class="flex items-center gap-6 text-sm font-medium text-gray-700">
+        <a href="https://www.linkedin.com/in/lucas-ericeira-73983010b/" target="_blank" rel="noopener" class="hover:text-brand-dark transition-colors">LinkedIn</a>
+        <a href="https://github.com/LucasTelesEriceira" target="_blank" rel="noopener" class="hover:text-brand-dark transition-colors">GitHub</a>
+        <a href="https://wa.me/5598985367084" target="_blank" rel="noopener" class="hover:text-brand-dark transition-colors">WhatsApp</a>
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Widget -->
-  <a href="https://wa.me/5598985367084?text=Olá,%20Lucas!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20um%20orçamento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" class="fixed bottom-6 right-6 z-50 flex items-center gap-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-4 py-3 rounded-full shadow-[0_0_25px_rgba(16,185,129,0.4)] transition-all duration-300 hover:scale-105 group">
-    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
-      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.572-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-    </svg>
-    <span class="text-xs uppercase tracking-wider hidden sm:inline" x-text="lang === 'pt' ? 'Falar no WhatsApp' : 'Chat on WhatsApp'">Falar no WhatsApp</span>
-  </a>
+
+  <!-- Scripts de Interação -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05 });
+
+    document.querySelectorAll('.anim').forEach(el => observer.observe(el));
+
+    // Fallback de segurança: revela qualquer elemento que não tenha disparado em 500ms
+    setTimeout(() => {
+      document.querySelectorAll('.anim:not(.visible)').forEach(el => {
+        el.classList.add('visible');
+      });
+    }, 500);
+  </script>
 
 </body>
 

@@ -446,7 +446,7 @@
         <p class="anim text-xs font-semibold tracking-widest text-brand-dark uppercase mb-3">Projetos em produção</p>
         <h2 class="anim font-serif text-3xl sm:text-4xl text-gray-900 mb-4">O que foi construído e para qual problema</h2>
         <p class="anim text-gray-600 mb-14 max-w-2xl">
-          Cada projeto abaixo nasceu de uma operação específica: impressão escolar em rede Linux, romaneio de carga, portal de transparência e formatação de mensagens para WhatsApp.
+          Cada projeto abaixo nasceu de uma operação específica: impressão escolar em rede Linux, agenda e gestão de um estúdio de estética, romaneio de carga, portal de transparência e formatação de mensagens para WhatsApp.
         </p>
 
         <!-- Case Principal em Destaque -->
@@ -503,6 +503,70 @@
                 </div>
                 <figcaption class="text-xs text-gray-300 mt-3 text-center">
                   Interface desktop em PyQt5 com pré-visualização, cálculo de folhas e custo em tempo real.
+                </figcaption>
+              </figure>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- Case em destaque 2: Ericeira Designer -->
+        <article class="anim delay-1 bg-stone-50 border border-gray-200/90 rounded-2xl overflow-hidden hover:border-brand/40 hover:shadow-lg transition-all mb-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+
+            <div class="lg:col-span-7 p-8 md:p-10 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                  <span class="text-xs font-bold text-brand-dark bg-brand-light px-3 py-1 rounded-full uppercase tracking-wider">Web App &amp; PWA</span>
+                  <span class="text-xs text-gray-600 font-medium">Em uso diário</span>
+                </div>
+
+                <h3 class="font-bold text-2xl sm:text-3xl text-gray-900 mb-5">Ericeira Designer — agendamento e gestão de estúdio</h3>
+
+                <div class="space-y-4 text-sm text-gray-600 leading-relaxed mb-6">
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-gray-900 mb-1">O problema antes</p>
+                    <p>
+                      Um estúdio de estética em São Luís/MA precisava receber agendamentos online sem conflito de horário e reunir atendimentos, vendas, estoque e despesas num só lugar, acessível pelo celular da profissional.
+                    </p>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-gray-900 mb-1">O que construí</p>
+                    <p>
+                      Site público onde a cliente escolhe profissional, procedimento, dia e horário livre (calculado pelos turnos, agendamentos e bloqueios cadastrados) e confirma pelo WhatsApp. Por trás, um painel administrativo instalável no celular (PWA) com agenda, clientes, ordens de serviço, estoque, vendas no balcão, faturas, despesas e DRE, e notificação push no iPhone a cada novo agendamento. A API é um plugin WordPress headless com autenticação JWT e perfis de acesso.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-6">
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Quasar 2</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Vue 3 + Pinia</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">WordPress REST (plugin)</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Web Push (VAPID)</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Alpine.js + Tailwind</span>
+                  <span class="text-xs text-gray-700 bg-white border border-gray-200 rounded-md px-2.5 py-1">Netlify + Hostinger</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-4">
+                <a href="https://ericeiradesigner.com.br/agendamento" target="_blank" rel="noopener" class="text-sm font-semibold text-brand-dark hover:underline inline-flex items-center gap-1.5">
+                  Testar o agendamento no ar →
+                </a>
+                <span class="text-xs text-gray-500">Código em repositório privado (cliente real)</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-rose-50 p-4 md:p-6 flex items-center justify-center border-t lg:border-t-0 lg:border-l border-gray-200/80">
+              <figure class="w-full max-w-sm">
+                <div class="rounded-xl overflow-hidden border border-gray-200 shadow-xl bg-white">
+                  <img src="imagens/print-ericeira-agenda.webp"
+                       alt="Tela de agendamento do site Ericeira Designer com escolha de profissional, procedimento, dia com vagas e horários livres"
+                       class="w-full h-auto block"
+                       width="560" height="820"
+                       loading="lazy" />
+                </div>
+                <figcaption class="text-xs text-gray-600 mt-3 text-center">
+                  Agendamento público: vagas calculadas em tempo real a partir da agenda do painel.
                 </figcaption>
               </figure>
             </div>
